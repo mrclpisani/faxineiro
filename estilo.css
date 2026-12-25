@@ -1,0 +1,14 @@
+@font-face{font-family:BV;src:url(BeVietnamPro-Bold.ttf);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#fff4e0;color:#1f1a2b;font:18px/1.65 "Segoe UI",system-ui,sans-serif}
+header{background:#79c2b5;border-bottom:8px solid #1f1a2b;padding:40px 24px}
+header img{display:block;width:min(420px,100%);margin:0 auto}
+main,footer{max-width:720px;margin:0 auto;padding:40px 24px}
+h1,h2{font-family:BV,"Segoe UI",sans-serif;line-height:1.2}
+h1{font-size:clamp(28px,6vw,40px);margin:0 0 16px}
+h2{font-size:23px;margin:36px 0 8px}
+p,ul{margin:0 0 14px}
+li{margin:6px 0}
+a{color:#1f1a2b;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #1f1a2b;outline-offset:3px}
+footer{border-top:4px solid #1f1a2b;font-size:16px}
